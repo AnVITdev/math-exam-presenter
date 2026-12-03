@@ -1,0 +1,23 @@
+{
+  "skill_name": "math-exam-presenter",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Solve the Set Theory and Mappings problem set in concise, exam-ready style, checking endpoint conditions and cross-checking the source answer key.",
+      "expected_output": "Solutions_Ch01.md scores >= 90/100 on grade_presentation.py, covers 100% of problems with all 5 standard sections, and matches the source answer key.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Solve the Calculus (Limits & Integrals) and Linear Systems problem sets from Problem 58 onwards, verifying all parameter cases with SymPy.",
+      "expected_output": "Solutions score >= 90/100, handle all degenerate/boundary cases (e.g., det = 0 vs det != 0), and contain zero leftover scratchpad text.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Compile all verified solutions into a single XeLaTeX PDF with a clickable Table of Contents and sidebar Bookmarks jumping directly to each problem.",
+      "expected_output": "2-pass xelatex build succeeds cleanly and verify_pdf_bookmarks.py confirms non-zero page count and complete bookmark outline entries.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[top=2cm,bottom=2cm,left=2cm,right=1.8cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage[unicode,pdfencoding=auto,bookmarks=true,bookmarksnumbered=true,bookmarksopen=true,colorlinks=true,linkcolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{bookmark}
+
+\setlist[itemize]{leftmargin=1.5em,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=2pt,topsep=3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\pagestyle{fancy}
+\setlength{\headheight}{14pt}
+\fancyhf{}
+\fancyhead[L]{\small\textit{Mathematics — Exam-Ready Solutions}}
+\fancyhead[R]{\small\textit{Compiled with XeLaTeX}}
+\fancyfoot[C]{\thepage}
+
+\title{\textbf{EXAM-READY MATHEMATICS SOLUTIONS}\\
+\large Concise, Rigorous, and Bookmarked for Fast Navigation}
+\author{Automated Presentation \& Verification}
+\date{\today}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+\section[Chapter X: Topic Name]{Chapter X: Topic Name}
+
+\begin{quote}\small
+\textbf{Source:} \texttt{ProblemSet.pdf} \\
+\textbf{Standard:} Timed written-exam presentation (direct, rigorous, no filler)
+\end{quote}
+
+\medskip\hrule\medskip
+
+\phantomsection
+\subsection*{Problem 1 (Level 1)}
+\addcontentsline{toc}{subsection}{Problem 1 (Level 1)}
+
+\textbf{Problem:} Statement of the problem...
+
+\textbf{Analysis \& Method:}
+\begin{itemize}
+\item Problem type \& key theorem/tool.
+\end{itemize}
+
+\textbf{Solution:}
+Concise, direct mathematical derivation.
+
+\textbf{Conclusion:} Final answer.
+
+\textbf{Verification \& Answer Key:}
+\begin{itemize}
+\item \textit{Self-check:} Boundary test / reverse substitution.
+\item \textit{Source answer:} \texttt{...} \(\to\) \textbf{Matches source answer.}
+\end{itemize}
+
+\end{document}
