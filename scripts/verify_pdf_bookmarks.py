@@ -58,6 +58,10 @@ def main() -> int:
         print(f"[ERROR] PDF file not found: {pdf}", file=sys.stderr)
         return 1
 
+    if not pdf.is_file():
+        print(f"[ERROR] Expected a PDF file, got: {pdf}", file=sys.stderr)
+        return 1
+
     pages, titles = inspect_pdf(pdf)
     print(f"PDF: {pdf.name} | Pages: {pages} | Bookmarks (/Title): {titles}")
 
